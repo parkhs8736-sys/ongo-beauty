@@ -5,8 +5,15 @@
     <link>https://parkhs8736-sys.github.io/ongo-beauty/story/</link>
     <description>온고뷰티가 헤어 도구를 만들며 발견한 생각과 머릿결 관리 기록</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:31:46 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:36:34 +0900</lastBuildDate>
     <atom:link href="https://parkhs8736-sys.github.io/ongo-beauty/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>볼륨매직용 매직기를 집에서도 사용할 수 있나요?</title>
+      <link>https://parkhs8736-sys.github.io/ongo-beauty/story/volume-straightener-at-home.html</link>
+      <description>볼륨매직용 매직기로 집에서 머리를 정돈할 때 확인할 사용 범위와 약제 시술의 주의점, 머리끝 곡선 만드는 순서입니다.</description>
+      <pubDate>Tue, 22 Dec 2026 08:36:34 +0900</pubDate>
+      <guid isPermaLink="true">https://parkhs8736-sys.github.io/ongo-beauty/story/volume-straightener-at-home.html</guid>
+    </item>
     <item>
       <title>전문가용 매직기와 가정용 고데기는 무엇이 다른가요?</title>
       <link>https://parkhs8736-sys.github.io/ongo-beauty/story/professional-vs-home-flat-iron.html</link>
@@ -139,13 +146,6 @@
       <description>엉킴, 수분, 한 번에 잡는 모발 양, 플레이트 상태를 순서대로 확인해 고데기 끼임 원인을 좁혀봅니다.</description>
       <pubDate>Thu, 22 Oct 2026 00:00:00 +0900</pubDate>
       <guid isPermaLink="true">https://parkhs8736-sys.github.io/ongo-beauty/story/why-hair-catches-in-straightener.html</guid>
-    </item>
-    <item>
-      <title>우리가 이 브랜드를 시작한 이유</title>
-      <link>https://parkhs8736-sys.github.io/ongo-beauty/story/why-we-started.html</link>
-      <description>작은 불편에서 시작된 고민이 어떻게 하나의 브랜드가 되었는지, 그 첫 마음을 기록합니다.</description>
-      <pubDate>Thu, 20 Aug 2026 00:00:00 +0900</pubDate>
-      <guid isPermaLink="true">https://parkhs8736-sys.github.io/ongo-beauty/story/why-we-started.html</guid>
     </item>
   </channel>
 </rss>
